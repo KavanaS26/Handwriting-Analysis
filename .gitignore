@@ -1,0 +1,10 @@
+# Never commit images of children, datasets, or trained files made from unlicensed data
+data/*
+!data/README.md
+*.jpg
+*.jpeg
+*.png
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+results/

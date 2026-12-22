@@ -1,0 +1,13 @@
+# Core pipeline (tested versions; newer versions normally work)
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+pillow
+matplotlib
+tqdm
+# Deep-learning part (preinstalled on Google Colab)
+torch
+torchvision
